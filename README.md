@@ -87,7 +87,6 @@ Images pushed to Amazon Elastic Container Registry (ECR) use a **sequential vers
 
 ### Automated Deployment Steps
 When a workflow is triggered, the pipeline executes the following steps:
-
 1. **Configure AWS Credentials:** Authenticates with AWS using standard GitHub Action secrets (`AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`).
 2. **Login to Amazon ECR:** Establishes a secure connection to the container registry.
 3. **Build & Tag Docker Image:** Compiles the Streamlit application and tags it using the `${{ github.run_number }}` variable (e.g., `aqi-tracker:v4`) and the `latest` tag.
