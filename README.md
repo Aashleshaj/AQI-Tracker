@@ -138,16 +138,13 @@ jmeter -n -t aqi_load_test.jmx -l test_results.jtl -e -o /path/to/html/report
    git clone https://github.com/Aashleshaj/AQI-Tracker.git
    cd AQI-Tracker
    ```
-
 2. **Build the Docker container:**
    ```bash
    docker build -t aqi-tracker .
    ```
-
 3. **Run the application:**
    ```bash
    docker run -p 8501:8501 aqi-tracker
    ```
-
 4. **Access the dashboard:** <br><br>
    Open ```bash `http://localhost:8501` ``` in your browser.
